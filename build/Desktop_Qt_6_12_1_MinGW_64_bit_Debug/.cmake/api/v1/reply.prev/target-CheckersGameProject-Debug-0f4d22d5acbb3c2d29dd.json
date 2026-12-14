@@ -84,13 +84,13 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 22,
+				"line" : 24,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 16,
+				"line" : 18,
 				"parent" : 0
 			},
 			{
@@ -537,8 +537,8 @@
 			"sourceIndexes" : 
 			[
 				0,
-				6,
-				7
+				8,
+				9
 			]
 		},
 		{
@@ -553,7 +553,9 @@
 			"name" : "Header Files",
 			"sourceIndexes" : 
 			[
-				3
+				3,
+				5,
+				6
 			]
 		},
 		{
@@ -567,14 +569,14 @@
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				5
+				7
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				8
+				10
 			]
 		}
 	],
@@ -608,6 +610,16 @@
 			"backtrace" : 4,
 			"path" : "mainwindow.ui",
 			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 4,
+			"path" : "data_structures/LinkedList.hpp",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"path" : "data_structures/Stack.hpp",
+			"sourceGroupIndex" : 2
 		},
 		{
 			"backtrace" : 47,

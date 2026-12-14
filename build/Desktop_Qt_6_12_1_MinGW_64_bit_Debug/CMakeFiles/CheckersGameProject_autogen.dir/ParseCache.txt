@@ -392,3 +392,6 @@ C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Str
 C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/main.cpp
 C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/mainwindow.cpp
  uic:ui_mainwindow.h
+C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/data_structures/Queue.hpp
+C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/data_structures/LinkedList.hpp
+C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/data_structures/Stack.hpp

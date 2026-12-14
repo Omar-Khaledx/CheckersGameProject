@@ -11,6 +11,9 @@ qt_add_executable(CheckersGameProject
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    data_structures/LinkedList.hpp
+    data_structures/Stack.hpp
+    data_structures/Queue.hpp
 )
 
 target_link_libraries(CheckersGameProject

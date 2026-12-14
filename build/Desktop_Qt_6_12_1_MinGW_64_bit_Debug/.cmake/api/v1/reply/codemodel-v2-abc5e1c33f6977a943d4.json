@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-988541127a1f904c2809.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CheckersGameProject",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "CheckersGameProject::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-CheckersGameProject-Debug-f431fc3f24182f1d3a6b.json",
+					"name" : "CheckersGameProject",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "CheckersGameProject_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-CheckersGameProject_autogen-Debug-a82f090cbcb0a2a98516.json",
+					"name" : "CheckersGameProject_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "CheckersGameProject_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-CheckersGameProject_autogen_timestamp_deps-Debug-e26064842522fb46dc6d.json",
+					"name" : "CheckersGameProject_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug",
+		"source" : "C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

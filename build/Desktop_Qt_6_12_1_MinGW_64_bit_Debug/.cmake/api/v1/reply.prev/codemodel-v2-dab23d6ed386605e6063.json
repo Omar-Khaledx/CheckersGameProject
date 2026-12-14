@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-a20eb4ac1530f5f5b269.json",
+					"jsonFile" : "directory-.-Debug-8464ab560ad1bb1db173.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -44,7 +44,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "CheckersGameProject::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-CheckersGameProject-Debug-2d987ff0fbcff884e537.json",
+					"jsonFile" : "target-CheckersGameProject-Debug-0f4d22d5acbb3c2d29dd.json",
 					"name" : "CheckersGameProject",
 					"projectIndex" : 0
 				},
