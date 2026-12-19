@@ -351,6 +351,36 @@
 	"HEADERS" : 
 	[
 		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/core/Board.hpp",
+			"MU",
+			"TAC5DWH4SE/moc_Board.cpp",
+			null
+		],
+		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/core/Move.hpp",
+			"MU",
+			"TAC5DWH4SE/moc_Move.cpp",
+			null
+		],
+		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/core/MoveGenerator.hpp",
+			"MU",
+			"TAC5DWH4SE/moc_MoveGenerator.cpp",
+			null
+		],
+		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/core/Piece.hpp",
+			"MU",
+			"TAC5DWH4SE/moc_Piece.cpp",
+			null
+		],
+		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/core/Types.hpp",
+			"MU",
+			"TAC5DWH4SE/moc_Types.cpp",
+			null
+		],
+		[
 			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/data_structures/LinkedList.hpp",
 			"MU",
 			"CS5RWDF5UE/moc_LinkedList.cpp",
@@ -446,6 +476,26 @@
 	"SETTINGS_FILE" : "C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/CheckersGameProject_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/core/Board.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/core/Move.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/core/MoveGenerator.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/core/Piece.cpp",
+			"MU",
+			null
+		],
 		[
 			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/main.cpp",
 			"MU",

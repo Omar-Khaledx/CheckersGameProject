@@ -84,13 +84,13 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 24,
+				"line" : 34,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 18,
+				"line" : 28,
 				"parent" : 0
 			},
 			{
@@ -415,7 +415,11 @@
 			[
 				0,
 				1,
-				2
+				2,
+				10,
+				12,
+				14,
+				16
 			]
 		}
 	],
@@ -537,8 +541,8 @@
 			"sourceIndexes" : 
 			[
 				0,
-				8,
-				9
+				18,
+				19
 			]
 		},
 		{
@@ -546,7 +550,11 @@
 			"sourceIndexes" : 
 			[
 				1,
-				2
+				2,
+				10,
+				12,
+				14,
+				16
 			]
 		},
 		{
@@ -555,7 +563,13 @@
 			[
 				3,
 				5,
-				6
+				6,
+				7,
+				8,
+				9,
+				11,
+				13,
+				15
 			]
 		},
 		{
@@ -569,14 +583,14 @@
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				7
+				17
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				10
+				20
 			]
 		}
 	],
@@ -620,6 +634,60 @@
 			"backtrace" : 4,
 			"path" : "data_structures/Stack.hpp",
 			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"path" : "data_structures/Queue.hpp",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"path" : "core/Types.hpp",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"path" : "core/Piece.hpp",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "core/Piece.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "core/Move.hpp",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "core/Move.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "core/Board.hpp",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "core/Board.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "core/MoveGenerator.hpp",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "core/MoveGenerator.cpp",
+			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 47,
