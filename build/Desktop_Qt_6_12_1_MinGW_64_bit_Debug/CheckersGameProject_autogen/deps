@@ -602,6 +602,15 @@ CheckersGameProject_autogen/timestamp: \
 	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeRCCompiler.cmake \
 	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/3.30.5/CMakeSystem.cmake \
 	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CheckersGameProject_autogen/moc_predefs.h \
+	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/core/Board.cpp \
+	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/core/Board.hpp \
+	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/core/Move.cpp \
+	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/core/Move.hpp \
+	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/core/MoveGenerator.cpp \
+	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/core/MoveGenerator.hpp \
+	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/core/Piece.cpp \
+	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/core/Piece.hpp \
+	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/core/Types.hpp \
 	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/data_structures/LinkedList.hpp \
 	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/data_structures/Queue.hpp \
 	C:/Users/abdel/Downloads/Computer\ Science/University\ Courses/Semester\ 3/Data\ Structures/CheckersGameProject/data_structures/Stack.hpp \

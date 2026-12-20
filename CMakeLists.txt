@@ -14,6 +14,15 @@ qt_add_executable(CheckersGameProject
     data_structures/LinkedList.hpp
     data_structures/Stack.hpp
     data_structures/Queue.hpp
+    core/Types.hpp
+    core/Piece.hpp
+    core/Piece.cpp
+    core/Move.hpp
+    core/Move.cpp
+    core/Board.hpp
+    core/Board.cpp
+    core/MoveGenerator.hpp
+    core/MoveGenerator.cpp
 )
 
 target_link_libraries(CheckersGameProject
