@@ -44,7 +44,7 @@ public:
     const T& front() const;
     T& back();
     const T& back() const;
-    bool empty() const;
+    bool isEmpty() const;
     int size() const;
     bool contains(const T& value) const;
 };
@@ -259,7 +259,7 @@ const T& sLinkedList<T>::back() const
 }
 
 template<typename T>
-bool sLinkedList<T>::empty() const { return head == nullptr; }
+bool sLinkedList<T>::isEmpty() const { return head == nullptr; }
 
 template<typename T>
 int sLinkedList<T>::size() const { return count; }
