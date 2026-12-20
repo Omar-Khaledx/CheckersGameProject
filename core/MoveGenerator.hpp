@@ -19,4 +19,4 @@ public:
     static bool hasAnyCapture(const Board& board, PlayerColor player);
 };
 
-#endif // MOVEGENERATOR_HPP
+#endif

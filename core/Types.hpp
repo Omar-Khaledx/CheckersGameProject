@@ -16,11 +16,12 @@ public:
     bool isValid() const { return row >= 0 && row <= 7 && col >= 0 && col <= 7; }
 };
 
-class CapturedPiece
-{
-public:
+struct CapturedPiece {
     Position pos;
-    PieceType type = PieceType::Empty;
+    PieceType type;
+
+    CapturedPiece(Position p = Position(), PieceType t = PieceType::Empty)
+        : pos(p), type(t) {}
 };
 
-#endif // TYPES_HPP
+#endif

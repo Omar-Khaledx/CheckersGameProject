@@ -1,72 +1,99 @@
 #include "Move.hpp"
+#include <sstream>
 
-Move::Move() : isCapture(false), causedPromotion(false), player(PlayerColor::None) {}
+Move::Move()
+    : isCapture(false), causedPromotion(false), player(PlayerColor::None) {}
 
-Move::Move(Position from, Position to, PlayerColor player) : Move()
-{
+Move::Move(Position from, Position to, PlayerColor player)
+    : isCapture(false), causedPromotion(false), player(player) {
     path.push_back(from);
     path.push_back(to);
-    this->player = player;
 }
 
-void Move::addStep(Position landingSquare) { path.push_back(landingSquare); }
+void Move::addStep(Position landingSquare) {
+    path.push_back(landingSquare);
+}
 
-void Move::addCapture(Position capturedPos, PieceType capturedType)
-{
-    capturedPieces.push_back(CapturedPiece{capturedPos, capturedType});
+void Move::addCapture(Position capturedPos, PieceType capturedType) {
+    capturedPieces.push_back(CapturedPiece(capturedPos, capturedType));
     isCapture = true;
 }
 
-Position Move::getStart() const
-{
-    if (path.empty())
+Position Move::getStart() const {
+    if (path.isEmpty()) {
         return Position{-1, -1};
-    return path.front();
+    }
+    return path.at(0);
 }
 
-Position Move::getEnd() const
-{
-    if (path.empty())
+Position Move::getEnd() const {
+    if (path.isEmpty()) {
         return Position{-1, -1};
-    return path.back();
+    }
+    return path.at(path.size() - 1);
 }
 
-int Move::getJumpCount() const { return capturedPieces.size(); }
+int Move::getJumpCount() const {
+    return capturedPieces.size();
+}
 
-bool Move::isMultiJump() const { return capturedPieces.size() > 1; }
+bool Move::isMultiJump() const {
+    return capturedPieces.size() > 1;
+}
 
-bool Move::getIsCapture() const { return isCapture; }
+const sLinkedList<Position>& Move::getPath() const {
+    return path;
+}
 
-const sLinkedList<Position>& Move::getPath() const { return path; }
+const sLinkedList<CapturedPiece>& Move::getCapturedPieces() const {
+    return capturedPieces;
+}
 
-const sLinkedList<CapturedPiece>& Move::getCapturedPieces() const { return capturedPieces; }
+void Move::setCausedPromotion(bool promoted) {
+    causedPromotion = promoted;
+}
 
-void Move::setCausedPromotion(bool promoted) { causedPromotion = promoted; }
+bool Move::getCausedPromotion() const {
+    return causedPromotion;
+}
 
-bool Move::getCausedPromotion() const { return causedPromotion; }
+bool Move::getIsCapture() const {
+    return isCapture;
+}
 
-std::string Move::toNotation() const
-{
-    if (path.empty())
+PlayerColor Move::getPlayer() const {
+    return player;
+}
+
+void Move::setPlayer(PlayerColor p) {
+    player = p;
+}
+
+std::string Move::posToString(const Position& pos) {
+    // Converts (row, col) to standard algebraic notation (e.g., (5, 0) -> "a3" on an 8x8 board)
+    char colChar = static_cast<char>('a' + pos.col);
+    int rowNum = 8 - pos.row;
+    return std::string(1, colChar) + std::to_string(rowNum);
+}
+
+std::string Move::toNotation() const {
+    if (path.isEmpty()) {
         return "";
-
-    std::ostringstream pathTaken;
-    std::string separator = isCapture ? " x " : " -> ";
-
-    for (int i = 0; i < path.size(); i++)
-    {
-        Position pos = path.at(i);
-        if (i)
-            pathTaken << separator;
-        pathTaken << "(" << pos.row << "," << pos.col << ")";
     }
 
-    if (causedPromotion)
-        pathTaken << " (K)";
+    std::ostringstream oss;
+    std::string separator = isCapture ? "x" : "-";
 
-    return pathTaken.str();
+    for (int i = 0; i < path.size(); ++i) {
+        if (i > 0) {
+            oss << separator;
+        }
+        oss << posToString(path.at(i));
+    }
+
+    if (causedPromotion) {
+        oss << "(K)";
+    }
+
+    return oss.str();
 }
-
-void Move::setPlayer(PlayerColor p) { player = p; }
-
-PlayerColor Move::getPlayer() const { return player; }

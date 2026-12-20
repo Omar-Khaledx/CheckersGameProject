@@ -1,20 +1,20 @@
-#ifndef BOARD_HPP
-#define BOARD_HPP
+#ifndef BOARD_H
+#define BOARD_H
 
-#include "Types.hpp"
 #include "Piece.hpp"
 #include "Move.hpp"
 
-class Board
-{
+class Board {
 private:
     Piece grid[8][8];
     int redCount;
     int blackCount;
+
 public:
     Board();
 
-    void reset(); // Places 12 Red pieces on rows 5–7 and 12 Black pieces on rows 0–2 on dark squares only
+    void reset();
+
     Piece getPiece(Position pos) const;
     void setPiece(Position pos, Piece piece);
 
@@ -24,10 +24,10 @@ public:
     bool isPromotionRow(Position pos, PlayerColor color) const;
 
     int getPieceCount(PlayerColor color) const;
-    void recountPieces();
 
     void applyMove(const Move& move);
     void revertMove(const Move& move);
+    void recountPieces();
 };
 
-#endif // BOARD_HPP
+#endif

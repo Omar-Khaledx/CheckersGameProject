@@ -108,7 +108,7 @@ sLinkedList<Move> MoveGenerator::getAllLegalMoves(const Board& board, PlayerColo
             }
         }
     }
-    if (!captures.empty())
+    if (!captures.isEmpty())
         return captures;
 
     sLinkedList<Move> simpleMoves;
@@ -141,5 +141,5 @@ sLinkedList<Move> MoveGenerator::getLegalMovesForPiece(const Board& board, Posit
 bool MoveGenerator::hasAnyCapture(const Board& board, PlayerColor player)
 {
     sLinkedList<Move> moves = getAllLegalMoves(board, player);
-    return !moves.empty() && moves.front().getIsCapture();
+    return !moves.isEmpty() && moves.front().getIsCapture();
 }
