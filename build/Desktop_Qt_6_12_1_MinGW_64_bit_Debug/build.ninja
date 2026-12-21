@@ -105,6 +105,14 @@ build CMakeFiles/CheckersGameProject.dir/core/MoveGenerator.cpp.obj: CXX_COMPILE
   OBJECT_DIR = CMakeFiles\CheckersGameProject.dir
   OBJECT_FILE_DIR = CMakeFiles\CheckersGameProject.dir\core
 
+build CMakeFiles/CheckersGameProject.dir/game/Game.cpp.obj: CXX_COMPILER__CheckersGameProject_unscanned_Debug C$:/Users/abdel/Downloads/Computer$ Science/University$ Courses/Semester$ 3/Data$ Structures/CheckersGameProject/game/Game.cpp || cmake_object_order_depends_target_CheckersGameProject
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_QML_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\CheckersGameProject.dir\game\Game.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always
+  INCLUDES = -I"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CheckersGameProject_autogen/include" -isystem C:/Qt/6.12.1/mingw_64/include/QtCore -isystem C:/Qt/6.12.1/mingw_64/include -isystem C:/Qt/6.12.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.12.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.12.1/mingw_64/include/QtGui
+  OBJECT_DIR = CMakeFiles\CheckersGameProject.dir
+  OBJECT_FILE_DIR = CMakeFiles\CheckersGameProject.dir\game
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target CheckersGameProject
@@ -113,7 +121,7 @@ build CMakeFiles/CheckersGameProject.dir/core/MoveGenerator.cpp.obj: CXX_COMPILE
 #############################################
 # Link the executable CheckersGameProject.exe
 
-build CheckersGameProject.exe: CXX_EXECUTABLE_LINKER__CheckersGameProject_Debug CMakeFiles/CheckersGameProject.dir/CheckersGameProject_autogen/mocs_compilation.cpp.obj CMakeFiles/CheckersGameProject.dir/main.cpp.obj CMakeFiles/CheckersGameProject.dir/mainwindow.cpp.obj CMakeFiles/CheckersGameProject.dir/core/Piece.cpp.obj CMakeFiles/CheckersGameProject.dir/core/Move.cpp.obj CMakeFiles/CheckersGameProject.dir/core/Board.cpp.obj CMakeFiles/CheckersGameProject.dir/core/MoveGenerator.cpp.obj | C$:/Qt/6.12.1/mingw_64/lib/libQt6Widgets.a C$:/Qt/6.12.1/mingw_64/lib/libQt6Gui.a C$:/Qt/6.12.1/mingw_64/lib/libQt6Core.a C$:/Qt/6.12.1/mingw_64/lib/libQt6EntryPoint.a CheckersGameProject.exe.manifest || CheckersGameProject_autogen CheckersGameProject_autogen_timestamp_deps
+build CheckersGameProject.exe: CXX_EXECUTABLE_LINKER__CheckersGameProject_Debug CMakeFiles/CheckersGameProject.dir/CheckersGameProject_autogen/mocs_compilation.cpp.obj CMakeFiles/CheckersGameProject.dir/main.cpp.obj CMakeFiles/CheckersGameProject.dir/mainwindow.cpp.obj CMakeFiles/CheckersGameProject.dir/core/Piece.cpp.obj CMakeFiles/CheckersGameProject.dir/core/Move.cpp.obj CMakeFiles/CheckersGameProject.dir/core/Board.cpp.obj CMakeFiles/CheckersGameProject.dir/core/MoveGenerator.cpp.obj CMakeFiles/CheckersGameProject.dir/game/Game.cpp.obj | C$:/Qt/6.12.1/mingw_64/lib/libQt6Widgets.a C$:/Qt/6.12.1/mingw_64/lib/libQt6Gui.a C$:/Qt/6.12.1/mingw_64/lib/libQt6Core.a C$:/Qt/6.12.1/mingw_64/lib/libQt6EntryPoint.a CheckersGameProject.exe.manifest || CheckersGameProject_autogen CheckersGameProject_autogen_timestamp_deps
   FLAGS = -g
   LINK_FLAGS = -mwindows
   LINK_LIBRARIES = C:/Qt/6.12.1/mingw_64/lib/libQt6Widgets.a  C:/Qt/6.12.1/mingw_64/lib/libQt6Gui.a  C:/Qt/6.12.1/mingw_64/lib/libQt6Core.a  -lmpr  -luserenv  -lmingw32  C:/Qt/6.12.1/mingw_64/lib/libQt6EntryPoint.a  -lshell32  -ld3d11  -ldxgi  -ldxguid  -ld3d12  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32

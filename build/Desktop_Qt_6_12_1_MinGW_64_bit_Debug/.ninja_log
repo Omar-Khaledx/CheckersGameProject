@@ -1,21 +1,21 @@
 # ninja log v6
-50	317	8191152982331910	CheckersGameProject_autogen/timestamp	7910120eb1a1225
-50	317	8191152982331910	CheckersGameProject_autogen/mocs_compilation.cpp	7910120eb1a1225
-50	317	8191152982331910	C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CheckersGameProject_autogen/timestamp	7910120eb1a1225
-50	317	8191152982331910	C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CheckersGameProject_autogen/mocs_compilation.cpp	7910120eb1a1225
-732	2131	8189579348514919	CMakeFiles/CheckersGameProject.dir/CheckersGameProject_autogen/mocs_compilation.cpp.obj	2d5e20b6b0336523
-250	1590	8189727616085060	CMakeFiles/CheckersGameProject.dir/main.cpp.obj	143606187a6ca5ca
-318	8847	8191152985008091	CMakeFiles/CheckersGameProject.dir/mainwindow.cpp.obj	8fc1d5fab0624c3d
-8847	9697	8191153070307610	CheckersGameProject.exe	93fb840dac56bf04
-304	936	8190928291191562	CMakeFiles/CheckersGameProject.dir/core/Piece.cpp.obj	d5d0b64f8c6f486b
-368	1180	8191152985499469	CMakeFiles/CheckersGameProject.dir/core/Board.cpp.obj	f2fdbf33d6bb1af1
-309	942	8190928291241590	CMakeFiles/CheckersGameProject.dir/core/Move.cpp.obj	77a6d23303292803
 123	358	8194158506045477	CheckersGameProject_autogen/timestamp	7910120eb1a1225
 123	358	8194158506045477	CheckersGameProject_autogen/mocs_compilation.cpp	7910120eb1a1225
 123	358	8194158506045477	C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CheckersGameProject_autogen/timestamp	7910120eb1a1225
 123	358	8194158506045477	C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CheckersGameProject_autogen/mocs_compilation.cpp	7910120eb1a1225
-441	4948	8194158509221085	CMakeFiles/CheckersGameProject.dir/core/MoveGenerator.cpp.obj	2655eb58b9a4edfa
-434	4949	8194158509161094	CMakeFiles/CheckersGameProject.dir/core/Board.cpp.obj	f2fdbf33d6bb1af1
+732	2131	8189579348514919	CMakeFiles/CheckersGameProject.dir/CheckersGameProject_autogen/mocs_compilation.cpp.obj	2d5e20b6b0336523
 358	5560	8194158508395886	CMakeFiles/CheckersGameProject.dir/main.cpp.obj	143606187a6ca5ca
 428	5592	8194158509091095	CMakeFiles/CheckersGameProject.dir/mainwindow.cpp.obj	8fc1d5fab0624c3d
 5592	6622	8194158560729284	CheckersGameProject.exe	a76ab00f79be62a6
+304	936	8190928291191562	CMakeFiles/CheckersGameProject.dir/core/Piece.cpp.obj	d5d0b64f8c6f486b
+434	4949	8194158509161094	CMakeFiles/CheckersGameProject.dir/core/Board.cpp.obj	f2fdbf33d6bb1af1
+309	942	8190928291241590	CMakeFiles/CheckersGameProject.dir/core/Move.cpp.obj	77a6d23303292803
+441	4948	8194158509221085	CMakeFiles/CheckersGameProject.dir/core/MoveGenerator.cpp.obj	2655eb58b9a4edfa
+97	338	8195660327071375	CheckersGameProject_autogen/timestamp	7910120eb1a1225
+97	338	8195660327071375	CheckersGameProject_autogen/mocs_compilation.cpp	7910120eb1a1225
+97	338	8195660327071375	C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CheckersGameProject_autogen/timestamp	7910120eb1a1225
+97	338	8195660327071375	C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CheckersGameProject_autogen/mocs_compilation.cpp	7910120eb1a1225
+427	5137	8195660330372860	CMakeFiles/CheckersGameProject.dir/game/Game.cpp.obj	ee2309777a1f1c41
+338	5860	8195660329487704	CMakeFiles/CheckersGameProject.dir/main.cpp.obj	143606187a6ca5ca
+412	5875	8195660330222859	CMakeFiles/CheckersGameProject.dir/mainwindow.cpp.obj	8fc1d5fab0624c3d
+5875	6745	8195660384859489	CheckersGameProject.exe	d03b0ec015f739f0

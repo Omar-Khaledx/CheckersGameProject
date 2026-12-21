@@ -84,13 +84,13 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 34,
+				"line" : 36,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 28,
+				"line" : 30,
 				"parent" : 0
 			},
 			{
@@ -419,18 +419,19 @@
 				10,
 				12,
 				14,
-				16
+				16,
+				18
 			]
 		}
 	],
 	"dependencies" : 
 	[
 		{
-			"backtrace" : 0,
-			"id" : "CheckersGameProject_autogen::@6890427a1f51a3e7e1df"
+			"id" : "CheckersGameProject_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
 		},
 		{
-			"id" : "CheckersGameProject_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+			"backtrace" : 0,
+			"id" : "CheckersGameProject_autogen::@6890427a1f51a3e7e1df"
 		}
 	],
 	"id" : "CheckersGameProject::@6890427a1f51a3e7e1df",
@@ -541,8 +542,8 @@
 			"sourceIndexes" : 
 			[
 				0,
-				18,
-				19
+				20,
+				21
 			]
 		},
 		{
@@ -554,7 +555,8 @@
 				10,
 				12,
 				14,
-				16
+				16,
+				18
 			]
 		},
 		{
@@ -569,7 +571,8 @@
 				9,
 				11,
 				13,
-				15
+				15,
+				17
 			]
 		},
 		{
@@ -583,14 +586,14 @@
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				17
+				19
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				20
+				22
 			]
 		}
 	],
@@ -687,6 +690,17 @@
 			"backtrace" : 4,
 			"compileGroupIndex" : 0,
 			"path" : "core/MoveGenerator.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"path" : "game/Game.hpp",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "game/Game.cpp",
 			"sourceGroupIndex" : 1
 		},
 		{

@@ -399,6 +399,12 @@
 			null
 		],
 		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/game/Game.hpp",
+			"MU",
+			"ZL6H5ELRUJ/moc_Game.cpp",
+			null
+		],
+		[
 			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/mainwindow.h",
 			"MU",
 			"EWIEGA46WW/moc_mainwindow.cpp",
@@ -493,6 +499,11 @@
 		],
 		[
 			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/core/Piece.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/Users/abdel/Downloads/Computer Science/University Courses/Semester 3/Data Structures/CheckersGameProject/game/Game.cpp",
 			"MU",
 			null
 		],

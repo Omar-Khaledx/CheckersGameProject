@@ -1,38 +1,39 @@
 #include "mainwindow.h"
-#include "core/Board.hpp"
-#include "core/MoveGenerator.hpp"
+#include "game/Game.hpp"
 #include <QApplication>
 #include <iostream>
 
 int main(int argc, char *argv[])
 {
-    // Test 1: Opening board (Red should have exactly 7 simple moves)
-    Board b;
-    sLinkedList<Move> openingMoves = MoveGenerator::getAllLegalMoves(b, PlayerColor::Red);
-    std::cout << "Test 1 (Opening moves, expect 7): " << openingMoves.size() << std::endl;
+    Game g;
 
-    // Test 2: Mandatory capture (place a Black piece at (4,1); Red should have ONLY 2 captures)
-    b.setPiece({4, 1}, Piece(PieceType::Black));
-    sLinkedList<Move> forcedCaptures = MoveGenerator::getAllLegalMoves(b, PlayerColor::Red);
-    std::cout << "Test 2 (Forced captures, expect 2): " << forcedCaptures.size() << std::endl;
-    for (int i = 0; i < forcedCaptures.size(); i++)
-        std::cout << "  " << forcedCaptures.at(i).toNotation() << std::endl;
+    // 1. Selecting (5,0) should highlight (4,1)
+    bool picked = g.selectSquare({5, 0});
+    std::cout << "Pick (5,0): " << picked
+              << " | Dots (expect 1): " << g.getHighlightedDestinations().size() << std::endl;
 
-    // Test 3: Double jump + King promotion cutoff
-    // Clear the board manually
-    for (int r = 0; r < 8; r++)
-        for (int c = 0; c < 8; c++)
-            b.setPiece({r, c}, Piece(PieceType::Empty));
+    // 2. Move to (4,1) -> turn switches to Black, undoStack size = 1
+    bool moved = g.selectSquare({4, 1});
+    std::cout << "Move to (4,1): " << moved
+              << " | Turn is Black (expect 1): " << (g.getCurrentTurn() == PlayerColor::Black)
+              << " | Undo size (expect 1): " << g.getUndoStack().size() << std::endl;
 
-    b.setPiece({4, 1}, Piece(PieceType::Red));
-    b.setPiece({3, 2}, Piece(PieceType::Black));
-    b.setPiece({1, 4}, Piece(PieceType::Black));
-    b.setPiece({1, 6}, Piece(PieceType::Black)); // Extra Black piece after row 0 (must NOT be jumped!)
+    // 3. Undo -> back to Red, piece back at (5,0)
+    bool undone = g.undoTurn();
+    std::cout << "Undo: " << undone
+              << " | Turn is Red (expect 1): " << (g.getCurrentTurn() == PlayerColor::Red)
+              << " | (5,0) is Red (expect 1): " << (g.getBoard().getPiece({5, 0}).getType() == PieceType::Red)
+              << " | (4,1) empty (expect 1): " << g.getBoard().getPiece({4, 1}).isEmpty() << std::endl;
 
-    sLinkedList<Move> promoJumps = MoveGenerator::getAllLegalMoves(b, PlayerColor::Red);
-    std::cout << "Test 3 (Double jump + King stop, expect 1): " << promoJumps.size() << std::endl;
-    for (int i = 0; i < promoJumps.size(); i++)
-        std::cout << "  " << promoJumps.at(i).toNotation() << std::endl;
+    // 4. Redo -> move re-applied cleanly
+    bool redone = g.redoTurn();
+    std::cout << "Redo: " << redone
+              << " | Turn is Black (expect 1): " << (g.getCurrentTurn() == PlayerColor::Black)
+              << " | (4,1) is Red (expect 1): " << (g.getBoard().getPiece({4, 1}).getType() == PieceType::Red) << std::endl;
+
+    // 5. Undo twice -> second call must safely return false
+    g.undoTurn();
+    std::cout << "Undo past start (expect 0): " << g.undoTurn() << std::endl;
 
     QApplication a(argc, argv);
     MainWindow w;

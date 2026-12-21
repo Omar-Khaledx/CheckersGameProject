@@ -23,6 +23,8 @@ qt_add_executable(CheckersGameProject
     core/Board.cpp
     core/MoveGenerator.hpp
     core/MoveGenerator.cpp
+    game/Game.hpp
+    game/Game.cpp
 )
 
 target_link_libraries(CheckersGameProject
